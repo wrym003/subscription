@@ -36,5 +36,15 @@ export default defineGkdApp({
       rules:
         'RelativeLayout[vid="new_person_dialog_top_container"] > @ImageView[vid="new_person_dialog_top_close_iv"][clickable=true][visibleToUser=true]',
     },
+    {
+      key: 3,
+      name: '全屏广告-VIP会员中心新会员弹窗',
+      desc: '点击大麦VIP会员中心新会员弹窗右上角的跳过按钮',
+      enable: false,
+      activityIds: '.homepage.MainActivity',
+      matchRoot: true,
+      rules:
+        'FrameLayout[vid="web_container"] > WebView > WebView > View > [name="android.app.AlertDialog"] > View > @Button[text="跳过"][clickable=true][visibleToUser=true]',
+    },
   ],
 });
