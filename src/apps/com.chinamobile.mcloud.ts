@@ -13,5 +13,16 @@ export default defineGkdApp({
       rules:
         '[vid="btn_push_notice_close_dialog"][clickable=true][visibleToUser=true]',
     },
+    {
+      key: 1,
+      name: '全屏广告-首页红包任务弹窗',
+      desc: '点击弹窗下方的关闭按钮；关闭即放弃当次红包任务',
+      enable: false,
+      activityIds: '.client.ui.MenuActivity',
+      fastQuery: true,
+      matchRoot: true,
+      rules:
+        '[vid="gmp_popup_container"][visibleToUser=true] + @ImageView[vid="gmp_bottom_close_btn"][clickable=true][visibleToUser=true]',
+    },
   ],
 });
