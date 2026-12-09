@@ -111,6 +111,14 @@ export default defineGkdApp({
             'ListView[childCount=4] > @LinearLayout[index=1][clickable=true][visibleToUser=true] > LinearLayout > TextView[text="不感兴趣"][visibleToUser=true]',
           ],
         },
+        {
+          key: 6,
+          name: '帖子详情页-点击直播广告关闭按钮',
+          activityIds: 'com.coolapk.market.view.feed.FeedDetailActivityV8',
+          action: 'clickNode',
+          matches:
+            'FrameLayout[vid="ad_container"] >n @FrameLayout[clickable=true][visibleToUser=true] >3 ImageView[desc="关闭广告"][visibleToUser=true]',
+        },
       ],
     },
     {
