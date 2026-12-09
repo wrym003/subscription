@@ -107,8 +107,8 @@ export default defineGkdApp({
           actionMaximum: 1,
           resetMatch: 'match',
           matches: [
-            'ListView[childCount=4] > LinearLayout[index=2] > LinearLayout > TextView[text="举报广告"][visibleToUser=true]',
-            'ListView[childCount=4] > @LinearLayout[index=1][clickable=true][visibleToUser=true] > LinearLayout > TextView[text="不感兴趣"][visibleToUser=true]',
+            'ListView[childCount=4] >n TextView[text="举报广告"][visibleToUser=true]',
+            '@LinearLayout[clickable=true][visibleToUser=true] >n TextView[text="不感兴趣"][visibleToUser=true]',
           ],
         },
         {
