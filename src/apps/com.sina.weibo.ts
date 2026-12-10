@@ -94,5 +94,19 @@ export default defineGkdApp({
       rules:
         '@FrameLayout[vid="close_layout"][clickable=true][visibleToUser=true] > ImageView[vid="ivClose"][visibleToUser=true]',
     },
+    {
+      key: 6,
+      name: '局部广告-评论区满意度评价卡片',
+      desc: '关闭详情页评论列表中插入的「评论区是否满意」评价卡片',
+      activityIds: 'com.sina.weibo.feed.detailrefactor.DetailPageActivity',
+      matchRoot: true,
+      order: -5,
+      actionMaximum: 1,
+      resetMatch: 'match',
+      // 快照 1796870717980：卡片标题无文案控件，用 desc 定位；
+      // 关闭按钮无 id/desc，用「标题之后的同父兄弟 + 可点击小尺寸容器」限定，不使用 index。
+      rules:
+        '[desc^="你对此评论区是否感到满意"] +n @FrameLayout[clickable=true][visibleToUser=true][childCount=1][width<150][height<150]',
+    },
   ],
 });
